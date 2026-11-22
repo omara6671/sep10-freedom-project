@@ -17,7 +17,7 @@ Since writing my first blog entry, I have moved further into the research phase 
 
 ## Freedom Project Progress Since Entry 1
 
-Since publishing Entry 1, I completed several important milestones for my Freedom Project:
+Since publishing Entry 1, I have completed several important milestones for my Freedom Project:
 
 * **10/26/2026** – Began gathering Part A research focused on automotive engineering software.
 * **11/02/2026** – Finished gathering Part A research focused on automotive engineering hardware.
@@ -54,7 +54,7 @@ Through sources such as [CATIA](https://www.3ds.com/products/catia), [Siemens NX
 
 I discovered that modern automotive engineering depends on software throughout nearly every stage of development. Programs such as CATIA, Creo, Fusion 360, Siemens NX, and Onshape allow engineers to create detailed digital vehicle models, while programs such as ANSYS and Simcenter help simulate crashes, airflow, durability, temperature, battery performance, and other real-world conditions.
 
-### Example Software Technology
+### Featured Software Technology
 
 ![CATIA Automotive Design](https://www.3ds.com/fileadmin/depositary/alliances/CRM_PARTATT/20141200/PPR0000189_1cava_1251_screen.jpg)
 
