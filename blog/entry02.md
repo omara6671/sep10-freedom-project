@@ -191,3 +191,5 @@ Answering these questions will help me move into the next stages of the project 
 
 ## Reflection
 Overall, this stage of the Freedom Project significantly expanded my understanding of automotive engineering technologies. Through researching both software and hardware systems, I discovered how much modern vehicles depend on computer-aided design programs, simulation platforms, robotics, testing equipment, sensors, and electric vehicle technologies. I also learned that gathering information is only part of the process; organizing and synthesizing that information is equally important. The work I completed during Part A has provided a strong foundation for my future website and has helped me develop valuable skills in research, organization, attention to detail, and effective searching. I am excited to continue building on this knowledge as I move further through the engineering design process and develop my final project.
+
+---
