@@ -324,6 +324,36 @@ Topic: **Automotive Engineering**
 
 ---
 
-## Part B: possible future technology
-* Idea
-  * Detail
+## Part B: Possible Future Technology
+
+### Magnetic Field Propulsion Vehicle
+
+![Magnetic Vehicle Concept](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz9J4fxYywXfsV6wuox_Q7VRHbCnWlwC5Aineg6BWgw0epHWWceaUz5E0&s=10)
+
+- Uses powerful magnetic fields instead of traditional engines.
+- Electromagnets could push and pull the vehicle forward through magnetic attraction and repulsion.
+- Could reduce friction and improve efficiency.
+- May reduce the number of moving mechanical parts.
+- Would combine physics, electrical engineering, and automotive engineering.
+
+### Shape-Shifting Smart Vehicle
+
+![Futuristic Concept Car](https://static.sociofyme.com/thumb/111140635/111140635.jpg?imgsize=1392403&width=420&height=746&resizemode=76)
+
+- A vehicle that can automatically change its shape depending on driving conditions.
+- Could become more aerodynamic at high speeds.
+- Could expand interior space when parked.
+- Smart materials and AI systems could continuously adjust the vehicle's structure.
+- May improve efficiency, comfort, and safety.
+
+### Solar Nanotech Vehicle Skin
+
+![Future Vehicle Concept](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgMx2GZ9idZJ5jXg3xnXtO0ZPGSOX3CnUnI6LZr35-HqGiLTfq9Lin400L&s=10)
+
+- The entire exterior surface of the vehicle could act as a solar energy collector.
+- Nanotechnology could allow energy to be generated across the whole body of the vehicle.
+- Could help recharge batteries while driving or parked.
+- May reduce dependence on charging stations.
+- Could make transportation more sustainable.
+
+---
