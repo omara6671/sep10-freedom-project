@@ -323,7 +323,6 @@ Topic: **Automotive Engineering**
 
 
 ---
-
 ## Part B: Possible Future Technology
 
 ### Magnetic Field Propulsion Vehicle
@@ -335,6 +334,8 @@ Topic: **Automotive Engineering**
 - Could reduce friction and improve efficiency.
 - May reduce the number of moving mechanical parts.
 - Would combine physics, electrical engineering, and automotive engineering.
+- Similar magnetic propulsion systems could potentially be adapted for motorcycles, personal transportation devices, and other future vehicles.
+- Could reduce mechanical wear because fewer physical components would need to touch each other during operation.
 
 ### Shape-Shifting Smart Vehicle
 
@@ -345,6 +346,13 @@ Topic: **Automotive Engineering**
 - Could expand interior space when parked.
 - Smart materials and AI systems could continuously adjust the vehicle's structure.
 - May improve efficiency, comfort, and safety.
+- To prevent parking issues, the vehicle could be programmed to stay within legal parking dimensions in public spaces.
+- Government regulations could limit how much the vehicle is allowed to expand outside its original footprint.
+- Expansion features could be limited to private property, garages, or designated smart parking areas.
+- The vehicle could automatically return to its standard size when entering public parking spaces to avoid taking additional room.
+- Multiple sensors could constantly monitor surrounding vehicles and obstacles before any shape adjustments occur.
+- Backup safety systems could immediately disable shape-shifting functions if an AI malfunction is detected.
+- Manual driver controls could allow the vehicle to override automated adjustments when necessary.
 
 ### Solar Nanotech Vehicle Skin
 
@@ -355,5 +363,15 @@ Topic: **Automotive Engineering**
 - Could help recharge batteries while driving or parked.
 - May reduce dependence on charging stations.
 - Could make transportation more sustainable.
+- Damaged sections of the solar skin could continue functioning independently without affecting the entire system.
+- Future versions could automatically adjust energy collection based on sunlight intensity and weather conditions.
 
+---
+
+### Key Takeaways
+
+- These technologies do not currently exist in the form described above but represent possible future directions for automotive engineering.
+- All three concepts focus on improving efficiency, sustainability, safety, and vehicle performance.
+- Future automotive engineering may combine advanced materials, artificial intelligence, renewable energy systems, and innovative propulsion methods.
+- As technology continues to advance, engineers may develop transportation systems that are dramatically different from today's vehicles.
 ---
