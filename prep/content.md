@@ -1,7 +1,14 @@
 # Content
 Topic: **Automotive Engineering**
 
-## Overview/Introduction/Context
+## Overview / Introduction / Context
+
+Automotive engineering is a field that combines multiple areas of technology, including mechanical engineering, electrical engineering, software development, manufacturing, robotics, and vehicle design. Throughout history, automotive technology has evolved from simple mechanical systems to highly advanced vehicles that depend on computers, sensors, simulations, automation, and electric power systems.
+
+This website explores both the present and future of automotive engineering. Part A focuses on existing technologies currently used by automotive engineers, including software and hardware systems involved in vehicle design, testing, manufacturing, safety, and performance. Part B explores possible future technologies that do not currently exist but could potentially transform transportation in the years ahead.
+
+By examining both current and future innovations, this project demonstrates how technology continues to shape automotive engineering and influence the development of safer, more efficient, more sustainable, and more advanced vehicles.
+
 * Automotive engineering combines mechanical engineering, electrical engineering, software development, manufacturing, and design to create safer, more efficient, and more advanced vehicles.
 * Modern vehicles rely heavily on software for design, simulation, testing, manufacturing, diagnostics, automation, and electric vehicle systems.
 * Automotive engineers use specialized software throughout the vehicle development process, from creating 3D models to testing crash safety and managing manufacturing operations.
@@ -324,10 +331,20 @@ Topic: **Automotive Engineering**
 
 ---
 ## Part B: Possible Future Technology
+ 
+### Organized by Category: Future Automotive Engineering Concepts
 
-### Magnetic Field Propulsion Vehicle
+### Future Propulsion Technology
+ 
+#### Magnetic Field Propulsion Vehicle
 
+* Picture:   
 ![Magnetic Vehicle Concept](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz9J4fxYywXfsV6wuox_Q7VRHbCnWlwC5Aineg6BWgw0epHWWceaUz5E0&s=10)
+* Image URL:
+ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz9J4fxYywXfsV6wuox_Q7VRHbCnWlwC5Aineg6BWgw0epHWWceaUz5E0&s=10
+ 
+  **Source researched:**
+ Concept image representing a possible future magnetic propulsion vehicle.
 
 - Uses powerful magnetic fields instead of traditional engines.
 - Electromagnets could push and pull the vehicle forward through magnetic attraction and repulsion.
@@ -337,9 +354,17 @@ Topic: **Automotive Engineering**
 - Similar magnetic propulsion systems could potentially be adapted for motorcycles, personal transportation devices, and other future vehicles.
 - Could reduce mechanical wear because fewer physical components would need to touch each other during operation.
 
-### Shape-Shifting Smart Vehicle
+### Future Adaptive Vehicle Technology
+ 
+#### Shape-Shifting Smart Vehicle
 
+* Picture:   
 ![Futuristic Concept Car](https://static.sociofyme.com/thumb/111140635/111140635.jpg?imgsize=1392403&width=420&height=746&resizemode=76)
+* Image URL:
+ https://static.sociofyme.com/thumb/111140635/111140635.jpg?imgsize=1392403&width=420&height=746&resizemode=76
+ 
+  **Source researched:**
+ Futuristic concept image representing adaptive and shape-changing vehicle designs.
 
 - A vehicle that can automatically change its shape depending on driving conditions.
 - Could become more aerodynamic at high speeds.
@@ -354,9 +379,17 @@ Topic: **Automotive Engineering**
 - Backup safety systems could immediately disable shape-shifting functions if an AI malfunction is detected.
 - Manual driver controls could allow the vehicle to override automated adjustments when necessary.
 
-### Solar Nanotech Vehicle Skin
+### Future Renewable Energy Technology
+ 
+#### Solar Nanotech Vehicle Skin
 
+* Picture:   
 ![Future Vehicle Concept](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgMx2GZ9idZJ5jXg3xnXtO0ZPGSOX3CnUnI6LZr35-HqGiLTfq9Lin400L&s=10)
+* Image URL:
+ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgMx2GZ9idZJ5jXg3xnXtO0ZPGSOX3CnUnI6LZr35-HqGiLTfq9Lin400L&s=10
+ 
+  **Source researched:**
+ Concept image representing future solar-powered vehicle technology.
 
 - The entire exterior surface of the vehicle could act as a solar energy collector.
 - Nanotechnology could allow energy to be generated across the whole body of the vehicle.
