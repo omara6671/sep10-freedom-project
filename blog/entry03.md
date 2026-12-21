@@ -273,7 +273,9 @@ I also explored [Siemens Simcenter](https://plm.sw.siemens.com/en-US/simcenter/)
 
 For automotive hardware, resources such as [FANUC](https://www.fanucamerica.com), [Bosch](https://www.bosch.com), and [Tesla](https://www.tesla.com) helped me explore robotics, vehicle technology, sensors, and electric transportation.
 
-These sources provided background information about current automotive engineering technologies. My three Part B concepts, however, remained my own speculative ideas, developed and improved through brainstorming and peer feedback.
+I also explored a [previous SEP10 Freedom Project about car engines and designs](https://ziguanl4660.github.io/sep10-freedom-project/), which helped me learn more about vehicle components, gasoline and hybrid engines, and how different automotive technologies can improve transportation efficiency.
+
+These sources provided background information about current automotive engineering technologies. My three Part B concepts, however, remained my own imagined ideas, developed and improved through brainstorming and peer feedback.
 
 I also used the concept images included in my [Freedom Project Content](https://github.com/omara6671/sep10-freedom-project/blob/main/prep/content.md) to visually represent the future inventions I imagined.
 
