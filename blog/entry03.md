@@ -131,7 +131,7 @@ Although these additions remain hypothetical, they helped me think more carefull
 
 After reviewing my classmates' comments and developing additional solutions, I revised my original Part B draft.
 
-My initial **15 bullet points expanded into 24 detailed bullet points**, including additional explanations about possible applications, safety features, limitations, and improvements.
+My initial **15 bullet points expanded into 26 detailed bullet points**, including additional explanations about possible applications, safety features, limitations, and improvements.
 
 This experience taught me that brainstorming is not simply about generating creative ideas. It also involves questioning those ideas, recognizing their weaknesses, and improving them through feedback and logical reasoning.
 
