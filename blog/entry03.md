@@ -431,7 +431,7 @@ I also want to ensure that the final website communicates more than a collection
 
 My goal is to help visitors understand **how technology connects to automotive engineering, how the field has developed, and how future innovations could influence transportation**.
 
-These next steps will allow me to move from researching and brainstorming ideas toward designing a product that communicates what I have learned.
+_These next steps will allow me to move from researching and brainstorming ideas toward designing a product that communicates what I have learned._
 
 ---
 
